@@ -4,7 +4,7 @@
 
 <p align="center">
   I’m an IT undergrad at <strong>Army Institute of Technology, Pune</strong>.<br />
-  I build music software, study satellite radar, and solve problems on Codeforces.
+  I turn songs into light, radar echoes into maps, and <code>Wrong Answer</code> into <code>Accepted</code>.
 </p>
 
 <p align="center">
@@ -28,36 +28,34 @@
 
 [**Criminal Network**](https://github.com/YashMishra9/Criminal_Network) · Trace connections between people, places, and events in synthetic case reports.
 
+### Tech stack
+
+<picture>
+  <source media="(max-width: 940px) and (prefers-reduced-motion: reduce)" srcset="art/inventory-mobile-still.svg" />
+  <source media="(max-width: 940px)" srcset="art/inventory-mobile.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="art/inventory-still.svg" />
+  <img width="100%" src="art/inventory.svg" alt="Languages: C++, C, Java, Python, JavaScript, TypeScript, SQL. Data and ML: PyTorch, pandas, NumPy, PostgreSQL, MySQL. Web and graphics: Three.js, GLSL, Tailwind CSS, Supabase, Prisma. Tools and cloud: Git, GitHub, VS Code, IntelliJ IDEA, Vercel, Netlify, Azure." />
+</picture>
+
+### GitHub stats
+
+<picture>
+  <source media="(max-width: 940px) and (prefers-reduced-motion: reduce)" srcset="dist/stats-mobile-still.svg" />
+  <source media="(max-width: 940px)" srcset="dist/stats-mobile.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="dist/stats-still.svg" />
+  <img width="100%" src="dist/stats.svg" alt="My GitHub commits, pull requests, active days and longest daily streak over the past year, plus the top five languages by bytes in my public, non-fork repositories." />
+</picture>
+
 ### A year on the waterfront
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="dist/city-still.svg" /><img src="dist/city.svg" width="100%" alt="A night skyline plotted from my GitHub contributions over the past year, oldest week on the left." /></picture>
 
-Each building is a week of GitHub activity. Busier weeks grow taller towers. [See how the city is drawn →](https://github.com/YashMishra9/YashMishra9/tree/main/tools)
-
-<details>
-<summary><strong>What I build with</strong></summary>
-
-- **Languages** · C++, C, Java, Python, JavaScript, TypeScript, SQL
-- **Data and ML** · PyTorch, pandas, NumPy, PostgreSQL, MySQL
-- **Web and graphics** · Three.js, GLSL, Tailwind CSS, Supabase, Prisma
-- **Tools and hosting** · Git, GitHub, VS Code, IntelliJ IDEA, Vercel, Netlify, Azure
-
-</details>
-
-<details>
-<summary><strong>GitHub stats and the contribution snake</strong></summary>
-
-<p align="center">
-  <img width="52%" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=YashMishra9&amp;show_icons=true&amp;hide_border=true&amp;title_color=ffbe8a&amp;icon_color=f69cb7&amp;text_color=efe8ff&amp;bg_color=171638" alt="Yash’s GitHub stats" />
-  <img width="45%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=YashMishra9&amp;layout=compact&amp;hide_border=true&amp;title_color=ffbe8a&amp;text_color=efe8ff&amp;bg_color=171638&amp;langs_count=8" alt="Most used languages in public repositories" />
-</p>
+Each tower is a week of GitHub activity. Each tile below is a day. [How the artwork updates →](https://github.com/YashMishra9/YashMishra9/tree/main/tools)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg" />
-  <img width="100%" alt="Snake traveling across my GitHub contributions" src="dist/github-snake.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="dist/trail-still.svg" />
+  <img width="100%" alt="A golden snake winds through my daily contributions." src="dist/trail.svg" />
 </picture>
-
-</details>
 
 <details>
 <summary><strong>Pet the cat on the pier</strong></summary>
