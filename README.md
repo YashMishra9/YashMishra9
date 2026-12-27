@@ -1,85 +1,69 @@
 <p align="center">
-  <a href="https://github.com/YashMishra9">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=570&text=Hello!%20I'm%20Yash" alt="Hello! I&#39;m Yash" />
-  </a>
+  <a href="https://yashportfolio-blush.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/dusk-still.svg" /><img src="art/dusk.svg" width="100%" alt="Yash Mishra — paddle through my interactive portfolio" /></picture></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=520&height=44&lines=I%20code.%20Sometimes%20it%20even%20works.;Works%20on%20my%20machine%E2%84%A2" alt="Typing headlines" />
+  I’m an IT undergrad at <strong>Army Institute of Technology, Pune</strong>.<br />
+  I build music software, study satellite radar, and solve problems on Codeforces.
 </p>
-
-### 🚀 About Me
-
-I came. I coded. I forgot.
-
-🔭 &nbsp;I'm currently working on **Things worth building.**  
-💬 &nbsp;Ask me about **Feminism!!**  
-😄 &nbsp;Pronouns: **co/der**  
-⚡ &nbsp;Fun fact: **I wasn't meant to do all this BS!!**
-
-### 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-</p>
-
-### 🔗 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/linkedin.com/in/yashmishra2005"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/yashmish._"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:anyashmishra@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=YashMishra9&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=YashMishra9&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <a href="https://yashportfolio-blush.vercel.app/"><strong>Paddle through my portfolio ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/yashmishra2005/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/yashmish._">Instagram</a> &nbsp;·&nbsp;
+  <a href="mailto:anyashmishra@gmail.com">Email</a>
 </p>
 
-### 📈 Contribution Graph
+### Selected work
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=YashMishra9&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <a href="https://reverieplayer.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/reverie-still.svg" /><img width="32%" src="art/reverie.svg" alt="Open Reverie" /></picture></a>
+  <a href="https://dhara-drishti-taupe.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/dhara-still.svg" /><img width="32%" src="art/dhara.svg" alt="Open the Dhara-Drishti map" /></picture></a>
+  <a href="https://criminal-network.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/network-still.svg" /><img width="32%" src="art/network.svg" alt="Explore Criminal Network" /></picture></a>
 </p>
 
-### 💭 Dev Quote
+[**Reverie**](https://github.com/YashMishra9/Reverie) · Watch the lighting change with each line of a song on Windows or Android.
+
+[**Dhara-Drishti**](https://github.com/YashMishra9/Dhara--Drishti) · How much computing power does it take to map sinking ground in three Indian cities?
+
+[**Criminal Network**](https://github.com/YashMishra9/Criminal_Network) · Trace connections between people, places, and events in synthetic case reports.
+
+### A year on the waterfront
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="dist/city-still.svg" /><img src="dist/city.svg" width="100%" alt="A night skyline plotted from my GitHub contributions over the past year, oldest week on the left." /></picture>
+
+Each building is a week of GitHub activity. Busier weeks grow taller towers. [See how the city is drawn →](https://github.com/YashMishra9/YashMishra9/tree/main/tools)
+
+<details>
+<summary><strong>What I build with</strong></summary>
+
+- **Languages** · C++, C, Java, Python, JavaScript, TypeScript, SQL
+- **Data and ML** · PyTorch, pandas, NumPy, PostgreSQL, MySQL
+- **Web and graphics** · Three.js, GLSL, Tailwind CSS, Supabase, Prisma
+- **Tools and hosting** · Git, GitHub, VS Code, IntelliJ IDEA, Vercel, Netlify, Azure
+
+</details>
+
+<details>
+<summary><strong>GitHub stats and the contribution snake</strong></summary>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+  <img width="52%" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=YashMishra9&amp;show_icons=true&amp;hide_border=true&amp;title_color=ffbe8a&amp;icon_color=f69cb7&amp;text_color=efe8ff&amp;bg_color=171638" alt="Yash’s GitHub stats" />
+  <img width="45%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=YashMishra9&amp;layout=compact&amp;hide_border=true&amp;title_color=ffbe8a&amp;text_color=efe8ff&amp;bg_color=171638&amp;langs_count=8" alt="Most used languages in public repositories" />
 </p>
 
----
-<p align="center"><i>⭐️ From <a href="https://github.com/YashMishra9">YashMishra9</a></i></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg" />
+  <img width="100%" alt="Snake traveling across my GitHub contributions" src="dist/github-snake.svg" />
+</picture>
 
-<h2 align="center">🐍 Contributions</h2>
+</details>
+
+<details>
+<summary><strong>Pet the cat on the pier</strong></summary>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="dist/github-snake.svg">
-    <img alt="GitHub Contribution Snake" src="dist/github-snake.svg">
-  </picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="art/cat-still.svg" /><img width="400" src="art/cat.svg" alt="A happy pixel cat at a laptop with hearts floating above its head" /></picture><br />
+  <em>“Works on my machine.”</em>
 </p>
-
+</details>

@@ -1,6 +1,7 @@
 """Draw the GitHub profile illustrations. Run with Python 3.10+; no dependencies."""
 
 import itertools
+import re
 from math import sin, sqrt
 from pathlib import Path
 from random import Random
@@ -18,7 +19,7 @@ CSS = """
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(1.3px)}}
 @keyframes float{0%,100%{transform:translate(0)}50%{transform:translate(4px,-3px)}}
 @keyframes wave{0%,100%{transform:translateX(-2px);opacity:.2}50%{transform:translateX(3px);opacity:1}}
-@keyframes rail{from{transform:translateX(-154px)}to{transform:translateX(480px)}}
+@keyframes rail{from{transform:translateX(-326px)}to{transform:translateX(308px)}}
 @keyframes comet{0%{transform:translate(0);opacity:0}2%{opacity:1}9%,100%{transform:translate(-85px,34px);opacity:0}}
 @keyframes drift{from{transform:translateX(-12px)}to{transform:translateX(12px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -44,8 +45,22 @@ def save(name, w, h, title, desc):
 <g clip-path="url(#frame)" shape-rendering="crispEdges">
 {"".join(buf)}</g></svg>
 """
-    (OUT / (name + ".svg")).write_text(data, encoding="utf8", newline="\n")
+    target = OUT / (name + ".svg")
+    target.write_text(data, encoding="utf8", newline="\n")
+    save_still(target)
     buf.clear()
+
+
+def save_still(target):
+    """Embedded SVGs may not inherit their host's media preferences."""
+    scene = target.read_text(encoding="utf8")
+    scene = re.sub(
+        r"<style>.*?</style>", "<style>.meteor,.shine{opacity:0}</style>", scene
+    )
+    scene = re.sub(r' style="[^"]*animation:[^"]*"', "", scene)
+    target.with_name(target.stem + "-still.svg").write_text(
+        scene, encoding="utf8", newline="\n"
+    )
 
 
 def group(attrs=""):
@@ -312,7 +327,7 @@ def bridge():
     rect(0, 130, 480, 1, "995183")
     group('transform="translate(172 0)"')
     anim("rail", 22, -11, "linear")
-    group('transform="translate(-172 0)"')
+
     for x in range(0, 140, 28):
         rect(x, 122, 27, 7, "382144")
         rect(x + 2, 121, 23, 1, "76405e")
@@ -324,7 +339,6 @@ def bridge():
     rect(141, 125, 3, 1, "ffcd84")
     oval(147, 127, 9, 6, "@glow")
     rect(146, 127, 2, 1, "fffbbb")
-    end()
     end()
     end()
 
