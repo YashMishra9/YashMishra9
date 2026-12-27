@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Refresh profile animations
 
 on:
   schedule:
@@ -16,6 +16,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Draw the skyline from the contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/city.py
+        continue-on-error: true
+
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
@@ -24,8 +30,8 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Push Snake
+      - name: Update generated art
         uses: EndBug/add-and-commit@v9
         with:
-          message: "Update contribution snake"
+          message: "Refresh contribution skyline and snake"
           add: "dist"
