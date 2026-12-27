@@ -27,7 +27,14 @@ CSS = """
 @keyframes sweep{0%,70%{transform:translateX(-345px)}100%{transform:translateX(348px)}}
 @keyframes flick{0%,75%,100%{transform:rotate(0)}87%{transform:rotate(18deg)}}
 @keyframes paddle{0%,100%{transform:rotate(-16deg)}48%{transform:rotate(20deg)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.meteor,.shine{opacity:0}}
+@keyframes page{0%,50%,96%,100%{opacity:0;transform:scaleX(1)}55%{opacity:1;transform:scaleX(1)}90%{opacity:1;transform:scaleX(-1)}95%{opacity:0;transform:scaleX(-1)}}
+@keyframes bubble{0%{transform:translateY(3px);opacity:0}25%,60%{opacity:1}100%{transform:translate(2px,-9px);opacity:0}}
+@keyframes turn{0%{opacity:1}6.25%,100%{opacity:0}}
+@keyframes launch{0%,100%{transform:translateY(1px)}50%{transform:translateY(-5px)}}
+@keyframes thrust{0%,100%{transform:scaleY(.6)}50%{transform:scaleY(1.12)}}
+@keyframes ember{0%{transform:translateY(0);opacity:0}25%,60%{opacity:1}100%{transform:translate(6px,-23px);opacity:0}}
+@keyframes pulse{0%,20%{transform:translateX(-6px)}90%,100%{transform:translateX(120px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.meteor,.shine,.leaf,.frame{opacity:0}}
 """
 
 
@@ -55,7 +62,9 @@ def save_still(target):
     """Embedded SVGs may not inherit their host's media preferences."""
     scene = target.read_text(encoding="utf8")
     scene = re.sub(
-        r"<style>.*?</style>", "<style>.meteor,.shine{opacity:0}</style>", scene
+        r"<style>.*?</style>",
+        "<style>.meteor,.shine,.leaf,.frame{opacity:0}</style>",
+        scene,
     )
     scene = re.sub(r' style="[^"]*animation:[^"]*"', "", scene)
     target.with_name(target.stem + "-still.svg").write_text(

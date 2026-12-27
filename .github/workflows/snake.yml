@@ -31,12 +31,24 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
+      - name: Apply the river palette to the contribution board
+        id: trail
+        run: python3 tools/trail.py
+        continue-on-error: true
+
+      - name: Render the campsite and language meters
+        id: stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/stats.py
+        continue-on-error: true
+
       - name: Update generated art
         uses: EndBug/add-and-commit@v9
         with:
-          message: "Refresh contribution skyline and snake"
+          message: "Refresh the skyline, contribution board and GitHub stats"
           add: "dist"
 
-      - name: Report a missed skyline update after saving the snake
-        if: steps.skyline.outcome == 'failure'
+      - name: Report missed updates after saving the successful renders
+        if: steps.skyline.outcome == 'failure' || steps.stats.outcome == 'failure' || steps.trail.outcome == 'failure'
         run: exit 1
