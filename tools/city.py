@@ -32,7 +32,6 @@ query {
   user(login: "YashMishra9") {
     contributionsCollection {
       contributionCalendar {
-        totalContributions
         weeks { contributionDays { date contributionCount } }
       }
     }
@@ -53,7 +52,10 @@ def calendar():
 def skyline(data):
     weeks = [w["contributionDays"] for w in data["weeks"]]
     totals = [sum(day["contributionCount"] for day in week) for week in weeks]
-    if not 52 <= len(weeks) <= 54 or sum(totals) != data["totalContributions"]:
+    # Count the same days we plot. A viewer's aggregate may include private activity.
+    days = sum(map(len, weeks))
+    print(f"Received {days} dates in {len(weeks)} weeks")
+    if not 52 <= len(weeks) <= 54 or days < 364:
         raise ValueError("Incomplete GitHub calendar")
     start = date.fromisoformat(weeks[0][0]["date"])
     stop = date.fromisoformat(weeks[-1][-1]["date"])

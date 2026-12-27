@@ -17,6 +17,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Draw the skyline from the contribution calendar
+        id: skyline
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 tools/city.py
@@ -35,3 +36,7 @@ jobs:
         with:
           message: "Refresh contribution skyline and snake"
           add: "dist"
+
+      - name: Report a missed skyline update after saving the snake
+        if: steps.skyline.outcome == 'failure'
+        run: exit 1
